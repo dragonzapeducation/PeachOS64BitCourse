@@ -8,7 +8,10 @@ In **Part 2**, we take the project to the next level:
 
 ---
 
-[![Get the Course](https://img.shields.io/badge/Get%20the%20Course-Discount%20Link-blue?style=for-the-badge&logo=appveyor)](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-one?coupon=KERNELPART2DISCOUNT)
+[![Module 1](https://img.shields.io/badge/Module%201-Enroll-blue?style=for-the-badge)](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-one)
+[![Module 2](https://img.shields.io/badge/Module%202-Enroll-blue?style=for-the-badge)](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-two)
+
+**Both modules are now available.**
 
 
 ## What You’ll Learn in This Course
@@ -42,7 +45,7 @@ This isn’t just theory—you’ll build a complete, modern OS step by step, st
 
 ---
 
-### 🔮 Coming in Module 2 (ETA: Dec 2025)
+### 🔹 Module 2 Overview — Now Available
 - Standard C library in userspace (`fopen`, `fread`, etc.) via `isr80h`.  
 - Full **windowing system** with interactive GUI elements.  
 - NVMe SSD driver (high-speed storage).  
@@ -55,11 +58,12 @@ By the end of Part 2, you’ll have built a **multi-threaded, 64-bit, GUI operat
 
 ## 📚 Take the Course
 This repo contains the **source code**, but the **course** walks you through every line of it step by step.  
-👉 [Enroll Here](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-one?coupon=KERNELPART2DISCOUNT) and start building your own OS today.
+👉 [Enroll in Module 1](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-one)
 
-### 🎉 Special Discount
-If you purchase **Module 1** before **Module 2** is released, you’ll get **Module 2 for just €34.99** (or equivalent in your currency).  
-Simply email **daniel@dragonzap.com** with proof of purchase. Module 2 is estimated to be released in December 2025
+👉 [Enroll in Module 2](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-two)
+
+Check the course pages for current pricing and promotions.
+
 
 ---
 
