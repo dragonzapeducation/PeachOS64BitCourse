@@ -2,9 +2,9 @@
 
 Both modules of Part 2 are available for enrollment.
 
-👉 [Enroll in Module 1](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-one)
+👉 [Enroll in Module 1](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-one?tracking=github)
 
-👉 [Enroll in Module 2](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-two)
+👉 [Enroll in Module 2](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-two?tracking=github)
 
 Check the course pages for current pricing and promotions.
 
