@@ -1,15 +1,15 @@
 # PeachOS64 — Build a Modern 64-Bit Operating System From Scratch
 
 This repository is the companion source code for **Part 2 of the PeachOS series**.  
-In [Part 1](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch?coupon=GITHUBKERNELDISCOUNT), we built **PeachOS**, a fully functioning **32-bit multitasking operating system**.  
+In [Part 1](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch?coupon=GITHUBKERNELDISCOUNT&tracking=github), we built **PeachOS**, a fully functioning **32-bit multitasking operating system**.  
 
 In **Part 2**, we take the project to the next level:  
 🚀 Building a **64-bit multi-threaded kernel** that runs in long mode with a **graphical user interface (GUI)** capable of rendering **interactive, clickable, draggable windows**.
 
 ---
 
-[![Module 1](https://img.shields.io/badge/Module%201-Enroll-blue?style=for-the-badge)](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-one)
-[![Module 2](https://img.shields.io/badge/Module%202-Enroll-blue?style=for-the-badge)](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-two)
+[![Module 1](https://img.shields.io/badge/Module%201-Enroll-blue?style=for-the-badge)](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-one?tracking=github)
+[![Module 2](https://img.shields.io/badge/Module%202-Enroll-blue?style=for-the-badge)](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-two?tracking=github)
 
 **Both modules are now available.**
 
@@ -58,9 +58,9 @@ By the end of Part 2, you’ll have built a **multi-threaded, 64-bit, GUI operat
 
 ## 📚 Take the Course
 This repo contains the **source code**, but the **course** walks you through every line of it step by step.  
-👉 [Enroll in Module 1](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-one)
+👉 [Enroll in Module 1](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-one?tracking=github)
 
-👉 [Enroll in Module 2](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-two)
+👉 [Enroll in Module 2](https://dragonzap.com/course/developing-a-multithreaded-kernel-from-scratch-part-two-module-two?tracking=github)
 
 Check the course pages for current pricing and promotions.
 
